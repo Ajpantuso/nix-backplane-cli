@@ -10,24 +10,24 @@
     flake-utils.lib.eachDefaultSystem (system:
       let
         pkgs = nixpkgs.legacyPackages.${system};
-        version = "1.1.0";
+        version = "1.1.1";
 
         sources = {
           x86_64-linux = {
             url = "https://github.com/openshift/backplane-cli/releases/download/v${version}/ocm-backplane_${version}_Linux_x86_64.tar.gz";
-            sha256 = "sha256-CwgPwxiCLKVIej2eoLeiDcHwlfQsOtrjIO0Hy5mbNYQ=";
+            sha256 = "sha256-znKGQa4OY7wmRAvAbsOYxggnpUJdqKKVKRfZl2zRqJU=";
           };
           aarch64-linux = {
             url = "https://github.com/openshift/backplane-cli/releases/download/v${version}/ocm-backplane_${version}_Linux_arm64.tar.gz";
-            sha256 = "sha256-RAClY2bXPCTg/DqScXvO9mxG+diIikP0cheHS0qrhCM=";
+            sha256 = "sha256-dtcvRA1sogpcobVAn/tTMkyWqYz7UzB/OP1ia6VoDK0=";
           };
           x86_64-darwin = {
             url = "https://github.com/openshift/backplane-cli/releases/download/v${version}/ocm-backplane_${version}_Darwin_x86_64.tar.gz";
-            sha256 = "sha256-48CZH2grKZW/XK7Mmn7ZYwXHk1gVc+KTAhVABEezfYc=";
+            sha256 = "sha256-rme3EPCqj4I3bU2DN0KxXikfGcICv2bNRvI5YO/MALM=";
           };
           aarch64-darwin = {
             url = "https://github.com/openshift/backplane-cli/releases/download/v${version}/ocm-backplane_${version}_Darwin_arm64.tar.gz";
-            sha256 = "sha256-P3PusNMs/JcZ/SZbuQUXfUz5NbtC6hiiVU5SJdPAKwU=";
+            sha256 = "sha256-dtB4AEAR+KtHT19pBtItNh4r/ZIUv3PDLiavG2iePxo=";
           };
         };
 
